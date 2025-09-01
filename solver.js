@@ -85,4 +85,4 @@ if (require.main === module) {
     console.log(`t2: ${s2}`);
 }
 
-module.exports = { conv, lagr, parse, solve };
+module.exports = { conv, lagr, parse, solvee};
