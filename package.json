@@ -1,0 +1,12 @@
+{
+  "name": "hashira-placements-assignment",
+  "version": "1.0.0",
+  "description": "Shamir's Secret Sharing polynomial interpolation solver",
+  "main": "solver.js",
+  "scripts": {
+    "start": "node solver.js",
+    "test": "node test.js"
+  },
+  "author": "divyadeep sundriyal",
+  "license": "MIT"
+}
